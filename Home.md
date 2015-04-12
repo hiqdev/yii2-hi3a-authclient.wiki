@@ -1,15 +1,15 @@
-Hi3a OAuth2 client for Yii 2
-----------------------------
+Hi3a OAuth2 client for Yii2
+---------------------------
 
 - It is the part of [hi3a](https://hiqdev.com/hi3a) and [HiPanel](https://hipanel.com).
 - It is based on [yiisoft/yii2-authclient](https://github.com/yiisoft/yii2-authclient).
-- Hi3a is AAA server which provides OAuth2, ABAC and logging.
+- Hi3a is AAA server providing OAuth2, ABAC and logging.
 
-### Installation
+### Installation #####################################################################
 
 As usual, [through composer](https://getcomposer.org/).
 
-### Quick Start
+### Quick Start ######################################################################
 
 To use this extension, add the following code in your application configuration:
 
@@ -27,7 +27,7 @@ To use this extension, add the following code in your application configuration:
     ],
 ```
 
-### Usage
+### Usage #########################################################################
 
 Usage is just the same as yii2-authclient.
 See [yii2-authclient](https://github.com/yiisoft/yii2-authclient)
