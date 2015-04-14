@@ -1,7 +1,7 @@
 Hi3a OAuth2 client for Yii2
 ---------------------------
 
-- It is the part of [hi3a](https://hiqdev.com/hi3a) and [HiPanel](https://hipanel.com).
+- It is the part of [Hi3a](https://hiqdev.com/hi3a) and [HiPanel](https://hipanel.com).
 - It is based on [yiisoft/yii2-authclient](https://github.com/yiisoft/yii2-authclient).
 - Hi3a is AAA server providing OAuth2, ABAC and logging.
 
