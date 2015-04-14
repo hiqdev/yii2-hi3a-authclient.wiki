@@ -1,5 +1,5 @@
-Hi3a OAuth2 client for Yii2
----------------------------
+OAuth2 client for yii2 to login through Hi3a
+--------------------------------------------
 
 - It is the part of [Hi3a](https://hiqdev.com/hi3a) and [HiPanel](https://hipanel.com).
 - It is based on [yiisoft/yii2-authclient](https://github.com/yiisoft/yii2-authclient).
